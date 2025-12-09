@@ -1,0 +1,12 @@
+[
+  {"id":1,"category":"Nourriture","date":"2025-01-03","amount":25.60},
+  {"id":2,"category":"Transport","date":"2025-01-04","amount":7.00},
+  {"id":3,"category":"Loisirs","date":"2025-01-07","amount":30.00},
+  {"id":4,"category":"Nourriture","date":"2025-01-10","amount":15.20},
+  {"id":5,"category":"Santé","date":"2025-01-12","amount":12.00},
+  {"id":6,"category":"Transport","date":"2025-01-14","amount":7.00},
+  {"id":7,"category":"Loisirs","date":"2025-01-18","amount":20.00},
+  {"id":8,"category":"Nourriture","date":"2025-01-20","amount":40.50},
+  {"id":9,"category":"Autres","date":"2025-01-22","amount":18.00},
+  {"id":10,"category":"Nourriture","date":"2025-01-25","amount":9.90}
+]

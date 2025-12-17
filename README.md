@@ -19,3 +19,6 @@ Remise sur GitHub:
 
 Notes:
 - Cette approche utilise Babel en navigateur pour simplifier la mise en place. Pour un projet réel, il est recommandé d'utiliser Vite/Create React App pour une compilation plus performante.
+
+# Bi
+
